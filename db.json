@@ -23,6 +23,12 @@
       "email": "jamal@exemple.com",
       "role": "user",
       "id": "CcfX_M73YBs"
+    },
+    {
+      "name": "Mohamed Nassiri",
+      "email": "mohamed@exemple.com",
+      "role": "user",
+      "id": "Z1YHncQf0zI"
     }
   ],
   "posts": [
@@ -43,12 +49,6 @@
       "title": "Gestion des erreurs HTTP",
       "author": 2,
       "content": "Une bonne gestion des erreurs est essentielle..."
-    },
-    {
-      "title": "hello",
-      "content": "hello world",
-      "author": "1",
-      "id": "1Qfag-594W0"
     }
   ],
   "comments": [
