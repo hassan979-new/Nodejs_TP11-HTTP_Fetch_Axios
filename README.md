@@ -1,70 +1,86 @@
-# Getting Started with Create React App
+# React – Communication HTTP avec Fetch et Axios
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## 📖 Description
+Ce projet est une **application React** qui illustre la communication HTTP entre un **frontend** et un **backend**.  
+Il compare l’utilisation de l’API **Fetch** et de la librairie **Axios** pour effectuer des requêtes HTTP basiques, avancées et avec upload de fichiers.  
+Le projet inclut également un service d’authentification et une gestion du cache.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 📂 Structure du projet
+```
+http-client-demo/
+├── db.json
+├── public/
+│   └── index.html
+├── src/
+│   ├── App.js
+│   ├── components/
+│   │   ├── FetchDemo/
+│   │   │   ├── FetchBasic.js
+│   │   │   ├── FetchAdvanced.js
+│   │   │   └── FetchUpload.js
+│   │   ├── AxiosDemo/
+│   │   │   ├── AxiosBasic.js
+│   │   │   └── AxiosAdvanced.js
+│   │   └── Auth/
+│   │       └── Login.js
+│   ├── hooks/
+│   │   └── useFetch.js
+│   ├── services/
+│   │   ├── authService.js
+│   │   ├── axiosInstance.js 
+│   │   └── cacheService.js  
+│   └── index.js
+├── package.json
+└── README.md
+```
 
-### `npm start`
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## ⚙️ Fonctionnalités
 
-### `npm test`
+### 🌐 API Fetch
+- **[Fetch Basique](ca://s?q=Fetch_basique)** : requêtes GET simples vers une API.  
+- **[Fetch Avancé](ca://s?q=Fetch_avancé)** : gestion des erreurs, headers et requêtes POST.  
+- **[Upload avec Fetch](ca://s?q=Upload_avec_Fetch)** : envoi de fichiers via `FormData`.  
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### ⚡ Axios
+- **[Axios Basique](ca://s?q=Axios_basique)** : requêtes GET/POST avec Axios.  
+- **[Axios Avancé](ca://s?q=Axios_avancé)** : configuration d’une instance Axios, interceptors, gestion des erreurs.  
 
-### `npm run build`
+### 🔑 Authentification
+- **[Login](ca://s?q=Authentification_Login)** avec Axios et gestion des tokens.  
+- Stockage sécurisé des informations utilisateur.  
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 🛠️ Services
+- **[authService](ca://s?q=Service_d_authentification)** : gestion des connexions/déconnexions.  
+- **[axiosInstance](ca://s?q=Instance_Axios_configurée)** : configuration centralisée des requêtes.  
+- **[cacheService](ca://s?q=Service_de_cache)** : optimisation des appels API.  
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🖥️ Exemple d’exécution
 
-### `npm run eject`
+https://github.com/user-attachments/assets/22512f9e-b629-4953-8209-8806cd5d7136
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
+##💡 Concepts pratiqués
+- Communication HTTP avec Fetch et Axios.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+- Gestion des erreurs et des headers.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+- Upload de fichiers avec FormData.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+- Authentification et gestion des tokens.
 
-## Learn More
+- Création de hooks personnalisés pour simplifier les appels API.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- Mise en place de services pour centraliser la logique.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 🧑‍💻 Auteur
+- 👤 Agouram Hassan  
+- ⚛️ Développement React
+- 🎓 Instructor : Mr. LACHGAR  
+- 📅 23 Mai 2026
